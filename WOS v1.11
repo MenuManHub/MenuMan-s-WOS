@@ -60,11 +60,11 @@ task.wait(0.1)
 
 -- CREATE WINDOW
 local Window = Rayfield:CreateWindow({
-   Name = "DurDom's World Of Stands",
+   Name = "MenuMan's World Of Stands",
    Icon = 0,
-   LoadingTitle = "DurDom Hub",
-   LoadingSubtitle = "by itzAyeJay",
-   ShowText = "DurDom Hub",
+   LoadingTitle = "MenuMan Hub",
+   LoadingSubtitle = "by DurDom",
+   ShowText = "MenuMan Hub",
    Theme = "Serenity",
    ToggleUIKeybind = Enum.KeyCode.Insert,  -- correct Enum
    DisableRayfieldPrompts = false,
@@ -73,8 +73,8 @@ local Window = Rayfield:CreateWindow({
    Discord = { Enabled = true, Invite = "8sMBYdwMKV", RememberJoins = true },
    KeySystem = false,
    KeySettings = {
-      Title = "DurDom Hub:",
-      Subtitle = "By: itzayejay",
+      Title = "MenuMan Hub:",
+      Subtitle = "By: DurDom",
       Note = "Join The Discord For Free Keys!",
       FileName = "Key",
       SaveKey = false,
